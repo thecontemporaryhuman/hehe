@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Be My Valentine? Bebecita q 💕</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@600&display=swap" rel="stylesheet"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating hearts layer -->
+<div class="hearts-bg" id="heartsBg"></div>
+
+<!-- Card -->
+<div class="card">
+  <!-- ribbon heart -->
+  <svg class="card-heart" viewBox="0 0 76 76" fill="none">
+    <path d="M38 68 C20 55, 2 42, 2 26 C2 14, 12 6, 22 6 C28 6, 34 10, 38 14 C42 10, 48 6, 54 6 C64 6, 74 14, 74 26 C74 42, 56 55, 38 68Z" fill="url(#hg1)"/>
+    <defs>
+      <linearGradient id="hg1" x1="2" y1="6" x2="74" y2="68">
+        <stop stop-color="#f472b6"/>
+        <stop offset="1" stop-color="#e11d48"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Question Block -->
+  <div class="question-block" id="questionBlock">
+    <p class="subtitle">kumakatok po sa imong puso ✨</p>
+    <h1>Will you <em>be</em><br/>my Valentine?</h1>
+    <div class="divider"></div>
+    <p class="message">
+      ginayuma m aq,<br/>
+      subukan m mag no burahin q to tas <em>yari k saken</em>.
+    </p>
+
+    <div class="btn-row" id="btnRow">
+      <button class="btn btn-yes" onclick="onYes()">Yes! 💕</button>
+      <button class="btn btn-no" id="btnNo" onclick="onNo()">No</button>
+    </div>
+  </div>
+
+  <!-- Yes Screen -->
+  <div class="yes-screen" id="yesScreen">
+    <div class="big-heart">💝</div>
+    <h2>Yun oh!!🎉</h2>
+    <p>
+      Predicted q na mag y-yes k😏<br/>
+      Can't wait to spend Valentine's<br/>
+      with <em>my bebecita</em>. 💌
+    </p>
+  </div>
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
